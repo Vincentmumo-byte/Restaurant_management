@@ -1,0 +1,11 @@
+{
+    "order": [],
+    "staff": [],
+    "table": [
+        {
+            "Table_number": 1,
+            "Capacity": 10,
+            "Status": "available"
+        }
+    ]
+}
