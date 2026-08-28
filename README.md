@@ -208,7 +208,7 @@ The purpose was not to build a perfect production application, but to take the P
 
 ## 👨‍💻 Author
 
-**Meshack Muasya**
+**Vincent MUMO**
 
 Learning Python and Backend Development.
 
